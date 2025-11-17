@@ -1,0 +1,40 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+#gameboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    width: 300px;
+    height: 300px;
+    margin-bottom: 20px;
+}
+
+.casilla {
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3em;
+    font-weight: bold;
+    border: 2px solid #333;
+    cursor: pointer;
+    height: 100px;
+}
+
+.casilla:hover {
+    background-color: #e0e0e0;
+}
+
+#mensaje {
+    height: 30px;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: green;
+}
